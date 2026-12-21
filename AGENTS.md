@@ -56,6 +56,7 @@ package.json / tsconfig.json / .eslintrc.cjs / .prettierrc.json / commitlint.con
 
 - 源码用 CommonJS（`require` / `module.exports`），无构建步骤；发布包只含 `libs/` 与 `CHANGELOG.md`（`files` 白名单；npm 不会自动附带 CHANGELOG），不要加 `.npmignore`。
 - 组件 options 与外部样式类只在 `libs/_Component.js` 声明。
+- `package.json` 的 `description` / `keywords` 以简体中文为主（小程序主要面向国内用户），仅保留 `miniprogram` / `miniapp` / `wechat` 等有检索作用的英文关键词和组件标识；`name`、脚本名、`license` 等标识符不翻译。
 - README 是公共组件 API 的事实来源：改 `properties` 或 `triggerEvent` 时同步更新 README 第 3 节的属性表 / 事件表，并同步 `libs/index.d.ts`。
 - 提交信息遵循约定式提交 `type(scope): subject`（如 `feat(state-item): ...`、`fix(libs): ...`、`docs(readme): ...`、`chore(tooling): ...`），由 commitlint 强制。
 - 版本与 CHANGELOG 由 changeset 驱动：改动先 `npm run changeset`，发布前在收尾分支执行 `npm run version`，不手工改版本号。

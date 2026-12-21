@@ -1,7 +1,7 @@
 {
     "name": "@mini-dev/states-view",
     "version": "0.2.0",
-    "description": "wechat miniapp states view components: state-container / state-item",
+    "description": "微信小程序状态视图组件库：通过 state-container / state-item 按一个状态值切换加载中、失败、成功等互斥视图",
     "miniprogram": "libs",
     "main": "libs/index.js",
     "types": "libs/index.d.ts",
@@ -32,12 +32,16 @@
     },
     "homepage": "https://github.com/xesam/minidev-states-view",
     "keywords": [
-        "miniapp",
+        "微信小程序",
+        "小程序",
+        "组件库",
+        "状态视图",
         "miniprogram",
+        "miniapp",
         "wechat",
-        "component",
         "states-view",
-        "state"
+        "state-container",
+        "state-item"
     ],
     "author": "xesam",
     "license": "MIT",
