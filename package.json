@@ -25,12 +25,12 @@
     },
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/miniapp-develop/states-view.git"
+        "url": "git+https://github.com/xesam/minidev-states-view.git"
     },
     "bugs": {
-        "url": "https://github.com/miniapp-develop/states-view"
+        "url": "https://github.com/xesam/minidev-states-view"
     },
-    "homepage": "https://github.com/miniapp-develop/states-view",
+    "homepage": "https://github.com/xesam/minidev-states-view",
     "keywords": [
         "miniapp",
         "miniprogram",
