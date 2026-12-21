@@ -1,4 +1,4 @@
-import {StateItem} from "../../../libs/index";
+const { StateItem } = require('@mini-dev/states-view');
 
 StateItem({
     created() {

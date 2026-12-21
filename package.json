@@ -1,23 +1,55 @@
 {
     "name": "@mini-dev/states-view",
-    "version": "0.1.1",
-    "description": "wexin miniapp states view",
+    "version": "0.2.0",
+    "description": "wechat miniapp states view components: state-container / state-item",
     "miniprogram": "libs",
     "main": "libs/index.js",
+    "types": "libs/index.d.ts",
+    "files": [
+        "libs",
+        "CHANGELOG.md"
+    ],
     "scripts": {
-        "test": "echo \"Error: no test specified\" && exit 1"
+        "lint": "eslint libs",
+        "format": "prettier --write .",
+        "format:check": "prettier --check .",
+        "typecheck": "tsc --noEmit",
+        "changeset": "changeset",
+        "version": "changeset version",
+        "release": "changeset publish",
+        "prepare": "husky"
+    },
+    "lint-staged": {
+        "*.{js,json,wxss,md}": "prettier --write",
+        "*.js": "eslint --fix"
     },
     "repository": {
         "type": "git",
-        "url": "git+git@github.com:miniapp-develop/states-view.git"
+        "url": "git+https://github.com/miniapp-develop/states-view.git"
     },
     "bugs": {
         "url": "https://github.com/miniapp-develop/states-view"
     },
     "homepage": "https://github.com/miniapp-develop/states-view",
-    "devDependencies": {
-    },
-    "keywords": [],
+    "keywords": [
+        "miniapp",
+        "miniprogram",
+        "wechat",
+        "component",
+        "states-view",
+        "state"
+    ],
     "author": "xesam",
-    "license": "MIT"
+    "license": "MIT",
+    "devDependencies": {
+        "@changesets/cli": "^2.27.11",
+        "@commitlint/cli": "^19.6.0",
+        "@commitlint/config-conventional": "^19.6.0",
+        "eslint": "^8.57.1",
+        "husky": "^9.1.7",
+        "lint-staged": "^15.2.10",
+        "miniprogram-api-typings": "^5.3.2",
+        "prettier": "^3.3.3",
+        "typescript": "^5.6.3"
+    }
 }

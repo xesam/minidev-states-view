@@ -1,4 +1,4 @@
-import {StateItem} from "../index";
+const { StateItem } = require('../index');
 
 StateItem({
     properties: {
@@ -6,5 +6,5 @@ StateItem({
             type: Boolean,
             value: true
         }
-    },
+    }
 });

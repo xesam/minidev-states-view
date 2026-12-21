@@ -13,19 +13,19 @@ Page({
         console.log('onUseWrapChanged', e.detail.value);
         this.setData({
             useWrap: e.detail.value
-        })
+        });
     },
     onTapPageState(e) {
         const state = e.currentTarget.dataset.state;
         this.setData({
             pageState: state
-        })
+        });
     },
     onTapSuccessState(e) {
         const state = e.currentTarget.dataset.state;
         this.setData({
             successState: state
-        })
+        });
     },
     onTapRetry(e) {
         this.setData({

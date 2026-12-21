@@ -1,4 +1,4 @@
-import {StateContainer} from "../index";
+const { StateContainer } = require('../index');
 
 StateContainer({
     properties: {
@@ -6,5 +6,5 @@ StateContainer({
             type: Boolean,
             value: true
         }
-    },
+    }
 });

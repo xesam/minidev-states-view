@@ -1,0 +1,9 @@
+{
+    "name": "sample-states-view-wechat",
+    "version": "0.0.0",
+    "private": true,
+    "description": "微信端示例：通过 file:.. 本地依赖 @mini-dev/states-view 演示 state-container / state-item 组件",
+    "dependencies": {
+        "@mini-dev/states-view": "file:.."
+    }
+}
