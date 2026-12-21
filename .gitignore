@@ -1,6 +1,11 @@
 .idea
+*.iml
 node_modules
 miniprogram_npm
-package-lock.json
-pnpm-lock.yaml
+.DS_Store
 project.private.config.json
+.husky/_
+
+# Local-only agent instruction files (AGENTS.md is the single source of truth)
+/CLAUDE.md
+*.local.md

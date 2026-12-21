@@ -1,41 +1,33 @@
-import ComponentCreator from "./_Component";
-import {StateItemBehavior, StateContainerBehavior, StateContainerKey, StateItemKey} from './StateBehaviors';
+// 包 JS 入口（package.json main）：纯 JS 工厂，不注册组件。
+// StateContainer / StateItem 为组件注入对应 Behavior 与 relations，供子目录组件和业务方的自定义状态组件复用。
+const { _Component } = require('./_Component');
+const { StateContainerBehavior, StateItemBehavior, StateContainerKey, StateItemKey } = require('./StateBehaviors');
 
-export function StateContainer(opts = {}, factory = ComponentCreator) {
-    if (!opts.behaviors) {
-        opts.behaviors = [];
-    }
-    if (!opts.relations) {
-        opts.relations = {};
-    }
+function StateContainer(opts = {}, factory = _Component) {
+    opts.behaviors = [].concat(opts.behaviors || []);
     opts.behaviors.unshift(StateContainerBehavior);
-    Object.assign(opts.relations, {
+    opts.relations = Object.assign(opts.relations || {}, {
         [StateItemKey]: {
             type: 'child',
             target: StateItemBehavior,
             linked(child) {
-                child._onParentChanged(this.data.state);
+                child._onLinked(this.data.state);
             }
         }
     });
-
     return factory(opts);
 }
 
-export function StateItem(opts = {}, factory = ComponentCreator) {
-    if (!opts.behaviors) {
-        opts.behaviors = [];
-    }
-    if (!opts.relations) {
-        opts.relations = {};
-    }
+function StateItem(opts = {}, factory = _Component) {
+    opts.behaviors = [].concat(opts.behaviors || []);
     opts.behaviors.unshift(StateItemBehavior);
-    Object.assign(opts.relations, {
+    opts.relations = Object.assign(opts.relations || {}, {
         [StateContainerKey]: {
             type: 'parent',
             target: StateContainerBehavior
         }
     });
-
     return factory(opts);
 }
+
+module.exports = { StateContainer, StateItem, _Component };

@@ -1,0 +1,9 @@
+node_modules
+sample-*/node_modules
+sample-*/miniprogram_npm
+miniprogram_npm
+*.lock
+package-lock.json
+pnpm-lock.yaml
+.husky/_
+*.wxml

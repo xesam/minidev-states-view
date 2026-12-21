@@ -1,7 +1,0 @@
-{
-    "usingComponents": {
-        "state-container": "../../libs/state-container/index",
-        "state-item": "../../libs/state-item/index",
-        "loading": "/pages/components/loading/index"
-    }
-}

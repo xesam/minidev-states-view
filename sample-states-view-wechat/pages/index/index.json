@@ -1,0 +1,7 @@
+{
+    "usingComponents": {
+        "state-container": "@mini-dev/states-view/state-container",
+        "state-item": "@mini-dev/states-view/state-item",
+        "loading": "/pages/components/loading/index"
+    }
+}
